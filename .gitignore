@@ -1,0 +1,84 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.env.local
+docs/*
+# Java/Maven
+backend/target/
+backend/.mvn/
+backend/storage/
+*.class
+*.jar
+*.war
+*.ear
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/.cache/
+node_modules/
+dist/
+coverage/
+
+# Package-manager and npm logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Uploaded documents and generated file storage
+storage/
+backend/storage/
+!storage/.gitkeep
+
+# IDE and editor metadata
+.idea/
+.vscode/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs and runtime files
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+~$*
+
+# Test and coverage output
+backend/target/surefire-reports/
+frontend/coverage/
+coverage/
+.nyc_output/
+
+# Local configuration and caches
+*.local
+.cache/
+.vite/
+
+# Do not ignore project documentation or environment examples.
+# docs/ is intentionally not ignored.
